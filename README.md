@@ -10,4 +10,4 @@ Android 10 or later. Open the downloaded file and allow installing from this sou
 
 By AD SOUND & SERVICE
 
-Version 2.9. Install the new file over the old one; your takes and settings stay.
+Version 3.0. Install the new file over the old one; your takes and settings stay.
